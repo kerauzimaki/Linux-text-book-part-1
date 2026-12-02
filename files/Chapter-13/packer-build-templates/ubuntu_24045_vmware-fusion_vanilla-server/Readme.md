@@ -1,0 +1,18 @@
+# Ubuntu 24.04.5 vanilla server for VMware Fusion
+
+This Packer template builds a Vagrant box from the Ubuntu Server 24.04.5 ISO using the VMware `vmware-iso` builder. It reuses the Ubuntu autoinstall files and post-install script from the copied `packer-build-templates` directory.
+
+Run the build from this folder on a Mac with VMware Fusion installed:
+
+```bash
+packer init .
+packer build .
+```
+
+Optional runtime variables:
+
+```bash
+packer build -var 'headless_build=true' -var 'memory_amount=8192' .
+```
+
+The output Vagrant box is written to the path set by `build_artifact_location` in `variables.pkr.hcl`.
