@@ -31,6 +31,7 @@ source "vmware-iso" "ubuntu-vault-server" {
   http_directory   = "subiquity/http"
   http_port_max    = 9200
   http_port_min    = 9001
+  network_adapter_type = "vmxnet3"
   iso_checksum     = var.iso_checksum
   iso_urls         = [var.iso_url]
   shutdown_command = "echo 'vagrant' | sudo -S shutdown -P now"
