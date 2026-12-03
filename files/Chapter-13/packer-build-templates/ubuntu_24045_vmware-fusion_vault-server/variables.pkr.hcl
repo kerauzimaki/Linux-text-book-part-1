@@ -22,10 +22,10 @@ variable "build_artifact_location" {
 
 variable "iso_url" {
   type = string
-  default = "https://mirrors.edge.kernel.org/ubuntu-releases/24.04.5/ubuntu-24.04.5-live-server-amd64.iso"
+  default = "https://cdimage.ubuntu.com/ubuntu/releases/24.04/release/ubuntu-24.04.5-live-server-arm64.iso"
 }
 
 variable "iso_checksum" {
   type = string
-  default = "file:http://mirrors.edge.kernel.org/ubuntu-releases/24.04.5/SHA256SUMS"
+  default = "file:https://cdimage.ubuntu.com/ubuntu/releases/24.04/release/SHA256SUMS"
 }

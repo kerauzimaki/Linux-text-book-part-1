@@ -27,12 +27,13 @@ source "vmware-iso" "ubuntu-vault-server" {
   ]
   boot_wait        = "5s"
   disk_size        = 35000
-  guest_os_type    = "ubuntu-64"
+  guest_os_type    = "arm-ubuntu-64"
+  firmware         = "efi"
   http_directory   = "subiquity/http"
   http_port_max    = 9200
   http_port_min    = 9001
-  disk_adapter_type = "nvme"
   network_adapter_type = "vmxnet3"
+  disk_adapter_type    = "nvme"
   iso_checksum     = var.iso_checksum
   iso_urls         = [var.iso_url]
   shutdown_command = "echo 'vagrant' | sudo -S shutdown -P now"
@@ -55,12 +56,13 @@ source "vmware-iso" "ubuntu-vanilla-server" {
   ]
   boot_wait        = "5s"
   disk_size        = 35000
-  guest_os_type    = "ubuntu-64"
+  guest_os_type    = "arm-ubuntu-64"
+  firmware         = "efi"
   http_directory   = "subiquity/http"
   http_port_max    = 9200
   http_port_min    = 9001
-  disk_adapter_type = "nvme"
   network_adapter_type = "vmxnet3"
+  disk_adapter_type    = "nvme"
   iso_checksum     = var.iso_checksum
   iso_urls         = [var.iso_url]
   shutdown_command = "echo 'vagrant' | sudo -S shutdown -P now"

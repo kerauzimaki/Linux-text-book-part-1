@@ -1,6 +1,6 @@
 # Ubuntu 24.04.5 Vault server for VMware Fusion
 
-This Packer template builds a Vagrant box from the Ubuntu Server 24.04.5 ISO, configures the Vagrant user, and installs Vault prerequisites and Vault using the copied post-install scripts.
+This Packer template builds an ARM64 Vagrant box from the Ubuntu Server 24.04.5 ISO, configures the Vagrant user, and installs Vault prerequisites and Vault using the copied post-install scripts. Build it on an Apple silicon Mac with VMware Fusion; Fusion on Apple silicon cannot run AMD64 guests.
 
 Run the build from this folder on a Mac with VMware Fusion installed:
 
