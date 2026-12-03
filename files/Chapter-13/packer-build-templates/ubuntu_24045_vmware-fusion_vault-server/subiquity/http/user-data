@@ -28,12 +28,13 @@ autoinstall:
     - git
     - build-essential
   network:
-    network:
-      version: 2
-      ethernets:
-        enp0s3:
-          dhcp4: true
-          dhcp-identifier: mac
+    version: 2
+    ethernets:
+      vmware:
+        match:
+          name: "en*"
+        dhcp4: true
+        dhcp-identifier: mac
   ssh:
     allow-pw: true
     install-server: true
