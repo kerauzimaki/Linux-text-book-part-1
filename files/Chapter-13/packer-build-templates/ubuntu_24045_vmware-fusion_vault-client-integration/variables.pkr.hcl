@@ -27,10 +27,18 @@ variable "iso_checksum" {
 
 # These values are read from Vault at build time; no application secrets are stored here.
 locals {
-  SSH_PASSWORD       = vault("/secret/data/server-ssh", "SSH_PASSWORD")
   SSH_USER           = vault("/secret/data/server-ssh", "SSH_USER")
   WP_DATABASE_USER   = vault("/secret/data/wordpress", "WP_DATABASE_USER")
-  WP_DATABASE_PASSWORD = vault("/secret/data/wordpress", "WP_DATABASE_PASSWORD")
   WP_URL             = vault("/secret/data/wordpress", "WP_URL")
   WP_DATABASE        = vault("/secret/data/wordpress", "WP_DATABASE")
+}
+
+local "SSH_PASSWORD" {
+  expression = vault("/secret/data/server-ssh", "SSH_PASSWORD")
+  sensitive  = true
+}
+
+local "WP_DATABASE_PASSWORD" {
+  expression = vault("/secret/data/wordpress", "WP_DATABASE_PASSWORD")
+  sensitive  = true
 }

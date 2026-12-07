@@ -42,7 +42,7 @@ source "vmware-iso" "vault-client" {
   ssh_timeout          = "25m"
   cpus                 = 2
   memory               = var.memory_amount
-  vm_name              = "vault-client"
+  vm_name              = "vault-client-${local.timestamp}"
   headless             = var.headless_build
 }
 

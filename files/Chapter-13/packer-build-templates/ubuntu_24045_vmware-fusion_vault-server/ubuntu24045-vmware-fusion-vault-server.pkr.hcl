@@ -42,7 +42,7 @@ source "vmware-iso" "ubuntu-vault-server" {
   ssh_timeout      = "25m"
   cpus             = 2
   memory           = var.memory_amount
-  vm_name          = "ubuntu-vault-server"
+  vm_name          = "ubuntu-vault-server-${local.timestamp}"
   headless         = var.headless_build
 }
 

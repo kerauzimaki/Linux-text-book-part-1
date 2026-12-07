@@ -5,6 +5,7 @@ This Packer template builds an ARM64 Vagrant box from the Ubuntu Server 24.04.5 
 Run the build from this folder on a Mac with VMware Fusion installed:
 
 ```bash
+mkdir -p ../build
 packer init .
 packer build .
 ```
